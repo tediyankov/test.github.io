@@ -1,0 +1,68 @@
+/* Main styles for the personal website */
+
+body {
+    font-family: 'Cutive Mono', monospace;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+}
+
+header .buttons {
+    margin-top: 10px;
+}
+
+header .button {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 15px;
+    background: #555;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+header .button:hover {
+    background: #777;
+}
+
+section {
+    margin: 20px 0;
+    padding: 20px;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #333;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

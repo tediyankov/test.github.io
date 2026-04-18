@@ -1,0 +1,75 @@
+body {
+    font-family: 'Cutive Mono', monospace;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 a {
+    color: #fff;
+    text-decoration: none;
+}
+
+header .buttons {
+    margin: 10px 0;
+}
+
+header .button {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 15px;
+    background: #555;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+header .button:hover {
+    background: #777;
+}
+
+section {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #333;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.downloads {
+    list-style: none;
+    padding: 0;
+}
+
+.downloads li {
+    margin: 5px 0;
+}
+
+.icon {
+    width: 20px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
